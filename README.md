@@ -26,9 +26,9 @@ atau lewat link berikut yaw:
 
 ## Rencana
 - [x] Fase 1: parser, grafik, tabrakan, 3 level
-- [ ] Fase 2: sistem skor, lebih banyak level, mode 2 pemain
-- [ ] Fase 3: unit test, mode edukasi (tampilkan turunan)
-- [ ] Fase 4: GIF demo, GitHub Actions, rilis
+- [x] Fase 2: sistem skor, lebih banyak level, mode 2 pemain
+- [x] Fase 3: unit test, mode edukasi (tampilkan turunan)
+- [x] Fase 4: GIF demo, GitHub Actions, rilis
 
 ## Lisensi
 MIT
