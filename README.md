@@ -2,7 +2,7 @@
 
 Game matematika berbasis web: tulis fungsi `y = f(x)`, lalu grafiknya menjadi lintasan peluru yang harus mengenai target dan menghindari rintangan.
 
-**Main:** (isi dengan link GitHub Pages Anda)
+**Main:** [(isi dengan link GitHub Pages Anda)](https://naelkecapasin.github.io/graphwar-lite/)
 
 ## Cara menjalankan
 Buka `index.html` di browser, atau jalankan server lokal:
@@ -10,8 +10,6 @@ Buka `index.html` di browser, atau jalankan server lokal:
     python -m http.server 8000
 
 lalu buka http://localhost:8000.
-atau lewat link berikut yaw:
- https://naelkecapasin.github.io/graphwar-lite/
 
 ## Konsep matematika yang dipakai
 - **Grafik fungsi:** kurva ditelusuri dengan langkah kecil (`STEP = 0.02`) lalu digambar sebagai garis.
