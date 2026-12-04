@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Graphwar-lite</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Graphwar-lite</h1>
+      <p class="lead">Tulis fungsi y = f(x). Grafiknya menjadi lintasan peluru: hindari bagian berarsir dan kenai semua lingkaran sasaran.</p>
+    </header>
+
+    <p id="info" class="info"></p>
+    <canvas id="board" width="800" height="560" aria-label="Arena permainan"></canvas>
+
+    <form id="shot-form" autocomplete="off">
+      <label for="fn"><i>y</i> =</label>
+      <input id="fn" type="text" value="0.5*x" spellcheck="false" aria-describedby="hint">
+      <button type="submit">Tembak</button>
+    </form>
+
+    <p class="examples">Coba contoh:
+      <button type="button" class="ex" data-fn="sin(x)">sin(x)</button>
+      <button type="button" class="ex" data-fn="0.1*x^2">0.1*x^2</button>
+      <button type="button" class="ex" data-fn="2*cos(x/2)">2*cos(x/2)</button>
+    </p>
+
+    <p id="msg" class="msg" role="status" aria-live="polite"></p>
+    <button id="next" type="button" hidden>Level berikutnya</button>
+
+    <p id="hint" class="hint">Operator: + - * / ^. Fungsi: sin, cos, tan, sqrt, abs, log, exp. Titik x = 0 adalah posisi penembak, dan kurva selalu digeser agar melewatinya. Garis putus-putus adalah pratinjau lintasan sebelum Anda menembak.</p>
+  </main>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjs/12.4.1/math.min.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>
