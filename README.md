@@ -30,5 +30,8 @@ atau lewat link berikut yaw:
 - [x] Fase 3: unit test, mode edukasi (tampilkan turunan)
 - [x] Fase 4: GIF demo, GitHub Actions, rilis
 
+## Tampilan
+<img width="903" height="468" alt="image" src="https://github.com/user-attachments/assets/7e7d1999-8506-460b-889c-9c0652e2ccd2" />
+
 ## Lisensi
 MIT
