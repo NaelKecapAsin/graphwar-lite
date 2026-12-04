@@ -10,6 +10,8 @@ Buka `index.html` di browser, atau jalankan server lokal:
     python -m http.server 8000
 
 lalu buka http://localhost:8000.
+atau lewat link berikut yaw:
+ https://naelkecapasin.github.io/graphwar-lite/
 
 ## Konsep matematika yang dipakai
 - **Grafik fungsi:** kurva ditelusuri dengan langkah kecil (`STEP = 0.02`) lalu digambar sebagai garis.
