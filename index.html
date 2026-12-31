@@ -24,7 +24,10 @@
       <input id="fn" type="text" value="0.5*x" spellcheck="false" aria-describedby="hint">
       <button type="submit">Tembak</button>
     </form>
-
+<details>
+  <summary>Lihat turunan</summary>
+  <p id="deriv"></p>
+</details>
     <p class="examples">Coba contoh:
       <button type="button" class="ex" data-fn="sin(x)">sin(x)</button>
       <button type="button" class="ex" data-fn="0.1*x^2">0.1*x^2</button>
@@ -38,6 +41,7 @@
   </main>
 
   <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjs/12.4.1/math.min.js"></script>
+  <script src="math-core.js"></script>
   <script src="game.js"></script>
 </body>
 </html>
