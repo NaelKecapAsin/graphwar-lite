@@ -1,0 +1,24 @@
+{
+  "name": "graphwar-lite",
+  "version": "1.0.0",
+  "description": "Game matematika berbasis web: tulis fungsi `y = f(x)`, lalu grafiknya menjadi lintasan peluru yang harus mengenai target dan menghindari rintangan.",
+  "main": "game.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/NaelKecapAsin/graphwar-lite.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/NaelKecapAsin/graphwar-lite/issues"
+  },
+  "homepage": "https://github.com/NaelKecapAsin/graphwar-lite#readme",
+  "devDependencies": {
+    "mathjs": "^12.4.1"
+  }
+}

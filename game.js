@@ -48,25 +48,7 @@ const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
 let preview = [];
 let levelIdx = 0, shots = 0, alive = [], busy = false, trail = [];
 
-// ---------- Parser ----------
-// Mengubah teks menjadi fungsi JavaScript f(t), t = jarak horizontal dari penembak.
-function parseFunction(text) {
-  const src = text.trim().replace(/^y\s*=\s*/i, '');
-  if (!src) throw new Error('Fungsi masih kosong.');
-  let node;
-  try {
-    node = math.compile(src);
-    node.evaluate({ x: 0 });
-  } catch (e) {
-    throw new Error('Ekspresi tidak valid: ' + e.message);
-  }
-  const fn = (t) => {
-    const v = node.evaluate({ x: t });
-    return typeof v === 'number' ? v : NaN; // bilangan kompleks dianggap tidak terdefinisi
-  };
-  if (!Number.isFinite(fn(0))) throw new Error('Fungsi harus bernilai terdefinisi di x = 0.');
-  return fn;
-}
+
 
 // ---------- Simulasi tembakan ----------
 // Kurva digeser agar selalu melewati penembak: y = y0 + f(t) - f(0).
@@ -276,6 +258,7 @@ nextBtn.addEventListener('click', () => loadLevel(levelIdx + 1));
 
 // Pratinjau: lintasan digambar putus-putus selagi pemain mengetik
 function updatePreview() {
+    document.getElementById('deriv').textContent = derivativeText(input.value);
   if (busy) return;
   trail = [];
   try { preview = trace(parseFunction(input.value), LEVELS[levelIdx]).points; }
